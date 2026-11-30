@@ -1,5 +1,9 @@
 [
     {
+        "title": "Move agentic AI into production with AWS Forward Deployed Engineering Competency Partners",
+        "link": "https://aws.amazon.com/blogs/apn/aws-forward-deployed-engineering-competency/"
+    },
+    {
         "title": "Predictive Maintenance at Scale with Treon Flow and AWS IoT Core",
         "link": "https://aws.amazon.com/blogs/apn/predictive-maintenance-at-scale-with-treon-flow-and-aws-iot-core/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Simplifying AWS Outposts Operations at Scale with CloudPrimus",
         "link": "https://aws.amazon.com/blogs/apn/simplifying-aws-outposts-operations-at-scale-with-cloudprimus/"
-    },
-    {
-        "title": "Automating compliance testing with Fisent, Launchpad.io, and Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/apn/automating-compliance-testing-with-fisent-bizai-on-pega-and-amazon-bedrock/"
     }
 ]
