@@ -1,5 +1,9 @@
 [
     {
+        "title": "AWS builds new paths from idea to app for developers",
+        "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+    },
+    {
         "title": "AWS Weekly Roundup: Local Zone in Bogot\u00e1, 30-minute Lambda timeout, and more (November 24, 2026)",
         "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Amazon S3 Tables now support all Apache Iceberg V3 data types",
         "link": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-support-all-apache-iceberg-v3-data-types/"
-    },
-    {
-        "title": "Amazon S3 Vectors now supports metadata pre-filtering for higher recall on filtered searches",
-        "link": "https://aws.amazon.com/blogs/aws/amazon-s3-vectors-now-supports-metadata-pre-filtering-for-higher-recall-on-filtered-searches/"
     }
 ]
