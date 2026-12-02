@@ -1,5 +1,9 @@
 [
     {
+        "title": "Announcing the general availability of AWS Assurance",
+        "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/"
+    },
+    {
         "title": "Make post-quantum cryptography updates routine with AWS-LC",
         "link": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Introducing the new AWS WAF security analytics dashboard",
         "link": "https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/"
-    },
-    {
-        "title": "How AWS Security Incident Response triages your security findings",
-        "link": "https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/"
     }
 ]

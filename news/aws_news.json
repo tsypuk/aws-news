@@ -1,5 +1,17 @@
 [
     {
+        "title": "AWS helps agents do more with your data",
+        "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+    },
+    {
+        "title": "AWS builds for more ambitious agents",
+        "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+        "title": "AWS is making a higher standard of security possible",
+        "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+    },
+    {
         "title": "AWS builds new paths from idea to app for developers",
         "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "All the numbers: Amazon Prime Day 2026 powered by AWS",
         "link": "https://aws.amazon.com/blogs/aws/all-the-numbers-amazon-prime-day-2026-powered-by-aws/"
-    },
-    {
-        "title": "AWS Weekly Roundup: Amazon Bedrock Managed Agents powered by OpenAI, Q3 service availability updates, Kiro workflows, and more (October 5, 2026)",
-        "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-openai-q3-service-availability-updates-kiro-workflows-and-more-october-5-2026/"
-    },
-    {
-        "title": "Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)",
-        "link": "https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview/"
-    },
-    {
-        "title": "Amazon S3 Tables now support all Apache Iceberg V3 data types",
-        "link": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-support-all-apache-iceberg-v3-data-types/"
     }
 ]

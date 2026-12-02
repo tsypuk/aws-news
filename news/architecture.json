@@ -12,10 +12,6 @@
         "link": "https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/"
     },
     {
-        "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-        "link": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/"
-    },
-    {
         "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
         "link": "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/"
     },
@@ -78,5 +74,9 @@
     {
         "title": "How to run a DR readiness engagement",
         "link": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/"
+    },
+    {
+        "title": "Validating your DR commitment: From controlled test to real-world readiness",
+        "link": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/"
     }
 ]
