@@ -1,5 +1,9 @@
 [
     {
+        "title": "Accelerating the adoption of post-quantum cryptography",
+        "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/"
+    },
+    {
         "title": "Announcing the general availability of AWS Assurance",
         "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
         "link": "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/"
-    },
-    {
-        "title": "Introducing the new AWS WAF security analytics dashboard",
-        "link": "https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/"
     }
 ]
