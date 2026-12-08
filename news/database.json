@@ -1,5 +1,29 @@
 [
     {
+        "title": "Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1",
+        "link": "https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/"
+    },
+    {
+        "title": "Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 2",
+        "link": "https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2/"
+    },
+    {
+        "title": "Access control with Trusted Language Extensions for PostgreSQL",
+        "link": "https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/"
+    },
+    {
+        "title": "How Amazon DocumentDB 8.x delivers superior price-performance",
+        "link": "https://aws.amazon.com/blogs/database/how-amazon-documentdb-8-x-delivers-superior-price-performance/"
+    },
+    {
+        "title": "Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices",
+        "link": "https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/"
+    },
+    {
+        "title": "Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1",
+        "link": "https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/"
+    },
+    {
         "title": "Deploy Amazon RDS for Oracle on AWS Outposts",
         "link": "https://aws.amazon.com/blogs/database/deploy-amazon-rds-for-oracle-on-aws-outposts/"
     },
@@ -54,29 +78,5 @@
     {
         "title": "Use query statistics to find slow and expensive queries in Aurora DSQL",
         "link": "https://aws.amazon.com/blogs/database/use-query-statistics-to-find-slow-and-expensive-queries-in-aurora-dsql/"
-    },
-    {
-        "title": "Add your organization\u2019s runbooks and policies using Retrieval Augmented Generation (RAG) on Amazon Aurora PostgreSQL",
-        "link": "https://aws.amazon.com/blogs/database/add-your-organizations-runbooks-and-policies-using-retrieval-augmented-generation-rag-on-amazon-aurora-postgresql/"
-    },
-    {
-        "title": "Build an AI-powered DBA assistant for Amazon Aurora and Amazon RDS with Kiro",
-        "link": "https://aws.amazon.com/blogs/database/build-an-ai-powered-dba-assistant-for-amazon-aurora-and-amazon-rds-with-kiro/"
-    },
-    {
-        "title": "Distribute Amazon RDS traffic between read replicas using Network Load Balancer",
-        "link": "https://aws.amazon.com/blogs/database/distribute-amazon-rds-traffic-between-read-replicas-using-network-load-balancer/"
-    },
-    {
-        "title": "PostgreSQL large objects: Best practices for Amazon Aurora and RDS",
-        "link": "https://aws.amazon.com/blogs/database/postgresql-large-objects-best-practices-for-amazon-aurora-and-rds/"
-    },
-    {
-        "title": "Exploring new features of Apache TinkerPop 3.8.x in Amazon Neptune",
-        "link": "https://aws.amazon.com/blogs/database/exploring-new-features-of-apache-tinkerpop-3-8-x-in-amazon-neptune/"
-    },
-    {
-        "title": "Fix Amazon Aurora MySQL error 63955: Virtual index ID overflow",
-        "link": "https://aws.amazon.com/blogs/database/fix-amazon-aurora-mysql-error-63955-virtual-index-id-overflow/"
     }
 ]

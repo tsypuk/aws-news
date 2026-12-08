@@ -1,82 +1,82 @@
 [
     {
-        "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-        "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+        "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
     },
     {
-        "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-        "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+        "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+        "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
     },
     {
-        "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"
+        "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+        "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
     },
     {
-        "title": "Meta ads is now available in AWS Quick",
-        "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/"
+        "title": "How Commonwealth Bank of Australia built agentic data lineage",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
     },
     {
-        "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-        "link": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/"
+        "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+        "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/"
     },
     {
-        "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-        "link": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/"
+        "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+        "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
     },
     {
-        "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/"
+        "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+        "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
     },
     {
-        "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/"
+        "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
     },
     {
-        "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/"
+        "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+        "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/"
     },
     {
-        "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-        "link": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/"
+        "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
     },
     {
-        "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/"
+        "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/"
     },
     {
-        "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
-        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/"
+        "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
     },
     {
-        "title": "Use Kimi Code CLI with models on Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/"
+        "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+        "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
     },
     {
-        "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
-        "link": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/"
+        "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+        "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
     },
     {
-        "title": "How the BMW Group governs hundreds of agents across thousands of developers",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/"
+        "title": "Foundation first: an agentic approach to foundation model development",
+        "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
     },
     {
-        "title": "Run your whole selling business in AWS Quick",
-        "link": "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/"
+        "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
     },
     {
-        "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
-        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/"
+        "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/"
     },
     {
-        "title": "Inside Amazon Connect Talent: The science of structured AI interviews",
-        "link": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/"
+        "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
     },
     {
-        "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks",
-        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/"
+        "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/"
     },
     {
-        "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
-        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/"
+        "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/"
     }
 ]

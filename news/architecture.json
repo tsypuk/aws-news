@@ -1,5 +1,25 @@
 [
     {
+        "title": "How IBM automated IAM access key governance at enterprise scale",
+        "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/"
+    },
+    {
+        "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+        "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/"
+    },
+    {
+        "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+        "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/"
+    },
+    {
+        "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+        "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/"
+    },
+    {
+        "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+        "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"
+    },
+    {
         "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
         "link": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/"
     },
@@ -58,25 +78,5 @@
     {
         "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
         "link": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/"
-    },
-    {
-        "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
-        "link": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/"
-    },
-    {
-        "title": "How OrderServ achieved up to 64% cost savings with multi-tenant ECS",
-        "link": "https://aws.amazon.com/blogs/architecture/how-orderserv-achieved-up-to-64-cost-savings-with-multi-tenant-ecs/"
-    },
-    {
-        "title": "How TUI scales threat modeling for 100+ teams with Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/"
-    },
-    {
-        "title": "How to run a DR readiness engagement",
-        "link": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/"
-    },
-    {
-        "title": "Validating your DR commitment: From controlled test to real-world readiness",
-        "link": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/"
     }
 ]

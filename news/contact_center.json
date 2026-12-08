@@ -1,5 +1,13 @@
 [
     {
+        "title": "Deflection is dead. The handoff is next: Introducing Resolutions in Connect Customer",
+        "link": "https://aws.amazon.com/blogs/contact-center/deflection-is-dead-the-handoff-is-next/"
+    },
+    {
+        "title": "Orchestrate back-office work with Resolutions on Amazon Connect Customer",
+        "link": "https://aws.amazon.com/blogs/contact-center/orchestrate-back-office-work-with-resolutions-on-amazon-connect-customer/"
+    },
+    {
         "title": "Agentic CCaaS: The new category for contact center platforms, and why it matters",
         "link": "https://aws.amazon.com/blogs/contact-center/agentic-ccaas-the-new-category-for-contact-center-platforms-and-why-it-matters/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Why Amazon Connect Customer Migrations Stall And How to Fix Them",
         "link": "https://aws.amazon.com/blogs/contact-center/why-amazon-connect-customer-migrations-stall-and-how-to-fix-them/"
-    },
-    {
-        "title": "Zero-touch onboarding for Amazon Connect Customer with Identity Center",
-        "link": "https://aws.amazon.com/blogs/contact-center/zero-touch-onboarding-for-amazon-connect-customer-with-identity-center/"
-    },
-    {
-        "title": "Build an Agentic AI IVR That Shapes Itself Per Client using Amazon Connect Customer",
-        "link": "https://aws.amazon.com/blogs/contact-center/build-an-agentic-ai-ivr-that-shapes-itself-per-client-using-amazon-connect/"
     }
 ]

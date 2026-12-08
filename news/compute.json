@@ -1,5 +1,17 @@
 [
     {
+        "title": "Verifying mobile app integrity at the API layer using AWS serverless",
+        "link": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/"
+    },
+    {
+        "title": "Keeping AWS Outposts and your stateful firewall on the same page",
+        "link": "https://aws.amazon.com/blogs/compute/keeping-aws-outposts-and-your-stateful-firewall-on-the-same-page/"
+    },
+    {
+        "title": "Stateful node recovery using Amazon EC2 ENI force detach",
+        "link": "https://aws.amazon.com/blogs/compute/stateful-node-recovery-using-amazon-ec2-eni-force-detach/"
+    },
+    {
         "title": "Handling large volume of transactions with AWS Lambda Managed Instances",
         "link": "https://aws.amazon.com/blogs/compute/handling-large-volume-of-transactions-with-aws-lambda-managed-instances/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Plan and measure EC2 flexibility with Amazon EC2 Capacity Manager",
         "link": "https://aws.amazon.com/blogs/compute/plan-and-measure-ec2-flexibility-with-amazon-ec2-capacity-manager/"
-    },
-    {
-        "title": "Introducing queue consumption mode for Apache Kafka in AWS Lambda",
-        "link": "https://aws.amazon.com/blogs/compute/introducing-queue-consumption-mode-for-apache-kafka-in-aws-lambda/"
-    },
-    {
-        "title": "Observing AWS Lambda durable functions with the Durable Execution Telemetry Exporter",
-        "link": "https://aws.amazon.com/blogs/compute/observing-aws-lambda-durable-functions-with-the-durable-execution-telemetry-exporter/"
-    },
-    {
-        "title": "Building document-investigation agents with Amazon Bedrock AgentCore and Amazon S3 Files",
-        "link": "https://aws.amazon.com/blogs/compute/building-document-investigation-agents-with-amazon-bedrock-agentcore-and-amazon-s3-files/"
     }
 ]

@@ -1,5 +1,25 @@
 [
     {
+        "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
+        "link": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/"
+    },
+    {
+        "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+        "link": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
+    },
+    {
+        "title": "Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ",
+        "link": "https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/"
+    },
+    {
+        "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+        "link": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/"
+    },
+    {
+        "title": "Amazon\u2019s central data team lowers Redshift costs, improves SLAs with RG",
+        "link": "https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/"
+    },
+    {
         "title": "How Klaviyo processes 3 billion daily events at scale with Amazon MSK Express",
         "link": "https://aws.amazon.com/blogs/big-data/how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazon-msk-express/"
     },
@@ -58,25 +78,5 @@
     {
         "title": "Amazon MSK Express brokers available on AWS Graviton4-based M8g instances",
         "link": "https://aws.amazon.com/blogs/big-data/amazon-msk-express-brokers-available-on-aws-graviton4-based-m8g-instances/"
-    },
-    {
-        "title": "How Veeva scaled big data with Amazon EMR on EKS",
-        "link": "https://aws.amazon.com/blogs/big-data/how-veeva-scaled-big-data-with-amazon-emr-on-eks/"
-    },
-    {
-        "title": "Deliver petabytes of Apache Kafka data to Amazon S3 at up to 60% lower cost with Amazon MSK Express brokers",
-        "link": "https://aws.amazon.com/blogs/big-data/deliver-petabytes-of-apache-kafka-data-to-amazon-s3-at-up-to-60-lower-cost-with-amazon-msk-express-brokers/"
-    },
-    {
-        "title": "Migrate Apache Solr to Amazon OpenSearch Service with the AI-driven Migration Assistant",
-        "link": "https://aws.amazon.com/blogs/big-data/migrate-apache-solr-to-amazon-opensearch-service-with-the-ai-driven-migration-assistant/"
-    },
-    {
-        "title": "Analyze Anthropic usage, spend, and access with AWS Glue, Amazon S3 Tables, and AWS Quick",
-        "link": "https://aws.amazon.com/blogs/big-data/analyze-anthropic-usage-spend-and-access-with-aws-glue-amazon-s3-tables-and-aws-quick/"
-    },
-    {
-        "title": "Introducing enhanced snapshots for Amazon Managed Service for Apache Flink",
-        "link": "https://aws.amazon.com/blogs/big-data/introducing-enhanced-snapshots-for-amazon-managed-service-for-apache-flink/"
     }
 ]

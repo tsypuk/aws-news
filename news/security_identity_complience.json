@@ -1,5 +1,13 @@
 [
     {
+        "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+        "link": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/"
+    },
+    {
+        "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+        "link": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/"
+    },
+    {
         "title": "Introducing AWS Credential Daemon",
         "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Introducing API and AI security on AWS, from discovery to protection",
         "link": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/"
-    },
-    {
-        "title": "Protect identity data with point-in-time recovery in Amazon Cognito",
-        "link": "https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/"
-    },
-    {
-        "title": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
-        "link": "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/"
     }
 ]

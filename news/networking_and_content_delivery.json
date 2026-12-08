@@ -1,5 +1,17 @@
 [
     {
+        "title": "Simplifying network operations with AWS Ops Agent for networking",
+        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/simplifying-network-operations-with-aws-ops-agent-for-networking/"
+    },
+    {
+        "title": "Introducing public DNS fallback for Amazon Route 53 private hosted zones",
+        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-public-dns-fallback-for-amazon-route-53-private-hosted-zones/"
+    },
+    {
+        "title": "Introducing Amazon EC2 at the Edge: High-performance networking for packet-intensive workloads (Gated Preview)",
+        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-amazon-ec2-at-the-edge-high-performance-networking-for-packet-intensive-workloads-gated-preview/"
+    },
+    {
         "title": "How Amazon CloudFront helped deliver Grand Theft Auto VI to players",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Introducing device posture assessment for AWS Client VPN",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-device-posture-assessment-for-aws-client-vpn/"
-    },
-    {
-        "title": "Introducing tunnel endpoints for private access to network segments",
-        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-tunnel-endpoints-for-private-access-to-network-segments/"
-    },
-    {
-        "title": "Introducing change-based throttling for Amazon Route 53 APIs",
-        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-change-based-throttling-for-amazon-route-53-apis/"
-    },
-    {
-        "title": "Use Bring Your Own ASN (BYOASN) to enforce data sovereignty on AWS Direct Connect public VIFs",
-        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/use-bring-your-own-asn-byoasn-to-enforce-data-sovereignty-on-aws-direct-connect-public-vifs/"
     }
 ]

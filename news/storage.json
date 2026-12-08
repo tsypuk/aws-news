@@ -1,5 +1,9 @@
 [
     {
+        "title": "Building resilient workloads with Amazon EBS multi-AZ volumes",
+        "link": "https://aws.amazon.com/blogs/storage/building-resilient-workloads-with-amazon-ebs-multi-az-volumes/"
+    },
+    {
         "title": "Protect your on-premises and self-managed workloads with AWS Backup",
         "link": "https://aws.amazon.com/blogs/storage/protect-on-premises-and-self-managed-workloads-with-aws-backup/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "How Proscia built unlimited observability with Amazon S3 and the Altinity Kubernetes Operator",
         "link": "https://aws.amazon.com/blogs/storage/how-proscia-built-unlimited-observability-with-amazon-s3-and-the-altinity-kubernetes-operator/"
-    },
-    {
-        "title": "Updating encryption on existing Amazon S3 objects with S3 Batch Operations",
-        "link": "https://aws.amazon.com/blogs/storage/updating-encryption-on-existing-amazon-s3-objects-with-s3-batch-operations/"
     }
 ]
