@@ -1,5 +1,9 @@
 [
     {
+        "title": "Rethink what\u2019s possible with AWS open source relational databases: Our 2026 innovations",
+        "link": "https://aws.amazon.com/blogs/database/rethink-whats-possible-with-aws-open-source-relational-databases-our-2026-innovations/"
+    },
+    {
         "title": "Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1",
         "link": "https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Accelerate your DynamoDB workloads with DynamoDB caching with Amazon ElastiCache Serverless for Valkey",
         "link": "https://aws.amazon.com/blogs/database/accelerate-your-dynamodb-workloads-with-dynamodb-caching-with-amazon-elasticache-serverless-for-valkey/"
-    },
-    {
-        "title": "Use query statistics to find slow and expensive queries in Aurora DSQL",
-        "link": "https://aws.amazon.com/blogs/database/use-query-statistics-to-find-slow-and-expensive-queries-in-aurora-dsql/"
     }
 ]

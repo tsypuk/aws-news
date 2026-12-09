@@ -1,5 +1,9 @@
 [
     {
+        "title": "How Spokeo built real-time Apache Spark observability on Amazon EMR on EC2",
+        "link": "https://aws.amazon.com/blogs/big-data/how-spokeo-built-real-time-apache-spark-observability-on-amazon-emr-on-ec2/"
+    },
+    {
         "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
         "link": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Reduce the complexity and cost of real-time processing with queues in Amazon Kinesis Data Streams",
         "link": "https://aws.amazon.com/blogs/big-data/reduce-the-complexity-and-cost-of-real-time-processing-with-queues-in-amazon-kinesis-data-streams/"
-    },
-    {
-        "title": "Amazon MSK Express brokers available on AWS Graviton4-based M8g instances",
-        "link": "https://aws.amazon.com/blogs/big-data/amazon-msk-express-brokers-available-on-aws-graviton4-based-m8g-instances/"
     }
 ]

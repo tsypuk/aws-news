@@ -1,5 +1,21 @@
 [
     {
+        "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+        "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+    },
+    {
+        "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+        "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+    },
+    {
+        "title": "How CentralSquare builds and tests software with AI-driven development",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+    },
+    {
+        "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+        "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+    },
+    {
         "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
         "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
     },
@@ -62,21 +78,5 @@
     {
         "title": "Build a governed generative AI inference solution on Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
-    },
-    {
-        "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/"
-    },
-    {
-        "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/"
     }
 ]

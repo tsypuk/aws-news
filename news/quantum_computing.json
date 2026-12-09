@@ -1,5 +1,9 @@
 [
     {
+        "title": "Using AI agents with Amazon Braket",
+        "link": "https://aws.amazon.com/blogs/quantum-computing/using-ai-agents-with-amazon-braket/"
+    },
+    {
         "title": "Observing prethermal dynamical phase transitions on QuEra Aquila with Amazon Braket",
         "link": "https://aws.amazon.com/blogs/quantum-computing/observing-prethermal-dynamical-phase-transitions-on-quera-aquila-with-amazon-braket/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "Explore NVIDIA CUDA-Q Applications Hub and Academic Library with Amazon Braket",
         "link": "https://aws.amazon.com/blogs/quantum-computing/explore-nvidia-cuda-q-applications-hub-and-academic-library-with-amazon-braket/"
-    },
-    {
-        "title": "Classiq and AWS Power Quantum-Classical Chemistry Innovation in Singapore with Hatch",
-        "link": "https://aws.amazon.com/blogs/quantum-computing/classiq-and-aws-power-quantum-classical-chemistry-innovation-in-singapore-with-hatch/"
     }
 ]

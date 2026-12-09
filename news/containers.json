@@ -1,5 +1,9 @@
 [
     {
+        "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
+        "link": "https://aws.amazon.com/blogs/containers/scaling-llm-inference-faster-on-amazon-eks-with-nvidia-modelexpress-and-efa/"
+    },
+    {
         "title": "Karpenter v1.15: GPU-aware provisioning, smarter node repair, and more",
         "link": "https://aws.amazon.com/blogs/containers/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "Deep dive: Auto scaling response times on Amazon ECS",
         "link": "https://aws.amazon.com/blogs/containers/deep-dive-auto-scaling-response-times-on-amazon-ecs/"
-    },
-    {
-        "title": "Measuring developer experience on an Amazon EKS developer platform",
-        "link": "https://aws.amazon.com/blogs/containers/measuring-developer-experience-on-an-amazon-eks-developer-platform/"
     }
 ]
