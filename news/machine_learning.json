@@ -1,5 +1,13 @@
 [
     {
+        "title": "Enable safe agentic payments through your agent with AgentCore payments",
+        "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+    },
+    {
+        "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+        "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
+    },
+    {
         "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
         "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Agentic OS: How AWS Quick runs and coordinates agents",
         "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
-    },
-    {
-        "title": "Foundation first: an agentic approach to foundation model development",
-        "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
-    },
-    {
-        "title": "Build a governed generative AI inference solution on Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
     }
 ]

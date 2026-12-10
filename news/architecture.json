@@ -1,9 +1,5 @@
 [
     {
-        "title": "How IBM automated IAM access key governance at enterprise scale",
-        "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/"
-    },
-    {
         "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
         "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/"
     },
@@ -78,5 +74,9 @@
     {
         "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
         "link": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/"
+    },
+    {
+        "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
+        "link": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/"
     }
 ]
