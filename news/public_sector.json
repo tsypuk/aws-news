@@ -1,5 +1,9 @@
 [
     {
+        "title": "Prepare for FedRAMP 20x Class A Certification with your GovRAMP assessment on AWS",
+        "link": "https://aws.amazon.com/blogs/publicsector/prepare-for-fedramp-20x-class-a-certification-with-your-govramp-assessment-on-aws/"
+    },
+    {
         "title": "Tactical edge integration at scale",
         "link": "https://aws.amazon.com/blogs/publicsector/tactical-edge-integration-at-scale/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Verify software supply chain security using AWS Nitro cryptographic verification",
         "link": "https://aws.amazon.com/blogs/publicsector/verify-software-supply-chain-security-using-aws-nitro-cryptographic-verification/"
-    },
-    {
-        "title": "Building a RAG architecture on Amazon Bedrock to support CJIS compliance",
-        "link": "https://aws.amazon.com/blogs/publicsector/building-a-rag-architecture-on-amazon-bedrock-to-support-cjis-compliance/"
     }
 ]

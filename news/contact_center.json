@@ -1,5 +1,17 @@
 [
     {
+        "title": "Design least-privilege security profiles in Amazon Connect Customer",
+        "link": "https://aws.amazon.com/blogs/contact-center/design-least-privilege-security-profiles-in-amazon-connect-customer/"
+    },
+    {
+        "title": "Enable click-to-dial from third-party CRMs in the Amazon Connect Customer agent workspace",
+        "link": "https://aws.amazon.com/blogs/contact-center/enable-click-to-dial-from-third-party-crms-in-the-amazon-connect-customer-agent-workspace/"
+    },
+    {
+        "title": "Configure Holiday Hours of Operation overrides in Amazon Connect Customer",
+        "link": "https://aws.amazon.com/blogs/contact-center/configure-holiday-hours-of-operation-overrides-in-amazon-connect-customer/"
+    },
+    {
         "title": "Agentic CCaaS: The new category for contact center platforms, and why it matters",
         "link": "https://aws.amazon.com/blogs/contact-center/agentic-ccaas-the-new-category-for-contact-center-platforms-and-why-it-matters/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Routing Screen Real Estate:  Your Agent Workspace Is the Next Routing Decision",
         "link": "https://aws.amazon.com/blogs/contact-center/routing-screen-real-estate-your-agent-workspace-is-the-next-routing-decision/"
-    },
-    {
-        "title": "Multi-KB Retrieval with Amazon Connect Customer AI Agents for Global Contact Centers",
-        "link": "https://aws.amazon.com/blogs/contact-center/multi-kb-retrieval-with-amazon-connect-customer-ai-agents-for-global-contact-centers/"
-    },
-    {
-        "title": "Free Sandbox Environments for Amazon Connect Customer on AWS Builder Center",
-        "link": "https://aws.amazon.com/blogs/contact-center/free-sandbox-environments-for-amazon-connect-customer-on-aws-builder-center/"
-    },
-    {
-        "title": "Why Amazon Connect Customer Migrations Stall And How to Fix Them",
-        "link": "https://aws.amazon.com/blogs/contact-center/why-amazon-connect-customer-migrations-stall-and-how-to-fix-them/"
     }
 ]

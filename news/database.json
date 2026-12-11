@@ -1,5 +1,17 @@
 [
     {
+        "title": "Protect Aurora DSQL clusters with point-in-time recovery",
+        "link": "https://aws.amazon.com/blogs/database/protect-aurora-dsql-clusters-with-point-in-time-recovery/"
+    },
+    {
+        "title": "Configure MSDTC for Amazon RDS for SQL Server in hybrid architectures using self-managed Active Directory",
+        "link": "https://aws.amazon.com/blogs/database/configure-msdtc-for-amazon-rds-for-sql-server-in-hybrid-architectures-using-self-managed-active-directory/"
+    },
+    {
+        "title": "Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification",
+        "link": "https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/"
+    },
+    {
         "title": "Rethink what\u2019s possible with AWS open source relational databases: Our 2026 innovations",
         "link": "https://aws.amazon.com/blogs/database/rethink-whats-possible-with-aws-open-source-relational-databases-our-2026-innovations/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "How to use Amazon Aurora DSQL audit logs",
         "link": "https://aws.amazon.com/blogs/database/how-to-use-amazon-aurora-dsql-audit-logs/"
-    },
-    {
-        "title": "Amazon RDS for MySQL LTS version 9.7 is now generally available",
-        "link": "https://aws.amazon.com/blogs/database/amazon-rds-for-mysql-lts-version-9-7-is-now-generally-available/"
-    },
-    {
-        "title": "Which AWS Database should you use?",
-        "link": "https://aws.amazon.com/blogs/database/which-aws-database-should-you-use/"
-    },
-    {
-        "title": "Accelerate your DynamoDB workloads with DynamoDB caching with Amazon ElastiCache Serverless for Valkey",
-        "link": "https://aws.amazon.com/blogs/database/accelerate-your-dynamodb-workloads-with-dynamodb-caching-with-amazon-elasticache-serverless-for-valkey/"
     }
 ]

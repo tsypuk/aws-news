@@ -1,5 +1,37 @@
 [
     {
+        "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+        "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+    },
+    {
+        "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/"
+    },
+    {
+        "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/"
+    },
+    {
+        "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+        "link": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
+    },
+    {
+        "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
+    },
+    {
+        "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+    },
+    {
         "title": "Enable safe agentic payments through your agent with AgentCore payments",
         "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
     },
@@ -46,37 +78,5 @@
     {
         "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
         "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
-    },
-    {
-        "title": "Migrate your Microsoft Copilot agents to AWS Quick",
-        "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
-    },
-    {
-        "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
-        "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/"
-    },
-    {
-        "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
-    },
-    {
-        "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/"
-    },
-    {
-        "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
-        "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
-    },
-    {
-        "title": "Agentic OS: How AWS Quick runs and coordinates agents",
-        "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
     }
 ]

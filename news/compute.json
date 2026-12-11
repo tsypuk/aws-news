@@ -1,5 +1,9 @@
 [
     {
+        "title": "Deploy Java apps from source to Elastic Beanstalk Cluster Mode",
+        "link": "https://aws.amazon.com/blogs/compute/deploy-java-apps-from-source-to-elastic-beanstalk-cluster-mode/"
+    },
+    {
         "title": "Verifying mobile app integrity at the API layer using AWS serverless",
         "link": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Implementing PostgreSQL logical replication between Amazon RDS for PostgreSQL instances on separate AWS Outposts",
         "link": "https://aws.amazon.com/blogs/compute/implementing-postgresql-logical-replication-between-amazon-rds-for-postgresql-instances-on-separate-aws-outposts/"
-    },
-    {
-        "title": "Plan and measure EC2 flexibility with Amazon EC2 Capacity Manager",
-        "link": "https://aws.amazon.com/blogs/compute/plan-and-measure-ec2-flexibility-with-amazon-ec2-capacity-manager/"
     }
 ]

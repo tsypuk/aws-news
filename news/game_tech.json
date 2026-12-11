@@ -1,5 +1,9 @@
 [
     {
+        "title": "Faster Unreal Engine servers on AWS Graviton with Amazon GameLift Servers",
+        "link": "https://aws.amazon.com/blogs/gametech/faster-unreal-engine-servers-on-aws-graviton-with-amazon-gamelift-servers/"
+    },
+    {
         "title": "Scale your game playtesting and protect your IP with Amazon GameLift Streams and Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/gametech/scale-your-game-playtesting-and-protect-your-ip-with-amazon-gamelift-streams-and-amazon-bedrock/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "How Agentic AI Is Transforming Game Infrastructure Management",
         "link": "https://aws.amazon.com/blogs/gametech/how-agentic-ai-is-transforming-game-infrastructure-management/"
-    },
-    {
-        "title": "Game integrity and cheat detection using AWS Game Analytics Pipeline, AWS Quick, and Kiro agentic IDE",
-        "link": "https://aws.amazon.com/blogs/gametech/game-integrity-and-cheat-detection-using-aws-game-analytics-pipeline-amazon-quick-and-kiro-agentic-ide/"
     }
 ]

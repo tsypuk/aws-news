@@ -1,5 +1,17 @@
 [
     {
+        "title": "Accelerating Financial Services workflows with AWS Quick for Industries",
+        "link": "https://aws.amazon.com/blogs/industries/accelerating-financial-services-workflows-with-aws-quick-for-industries/"
+    },
+    {
+        "title": "How Invesco cut Kubernetes troubleshooting from 30 minutes to seconds with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "Make smarter media investments with Automotive Customer Intelligence in AWS Quick",
+        "link": "https://aws.amazon.com/blogs/industries/make-smarter-media-investments-with-automotive-customer-intelligence-in-aws-quick/"
+    },
+    {
         "title": "AWS Quick for life sciences: Specialized AI for research teams",
         "link": "https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/"
     },
@@ -26,17 +38,5 @@
     {
         "title": "lululemon pilots store feedback with Amazon Bedrock AgentCore and AWS Quick",
         "link": "https://aws.amazon.com/blogs/industries/lululemon-pilots-store-feedback-with-amazon-bedrock-agentcore-and-aws-quick/"
-    },
-    {
-        "title": "Building highly available real-time bidding workloads with AWS RTB Fabric",
-        "link": "https://aws.amazon.com/blogs/industries/building-highly-available-real-time-bidding-workloads-with-aws-rtb-fabric/"
-    },
-    {
-        "title": "Beyond the copilot: Why financial institutions need governed AI on AgentCore",
-        "link": "https://aws.amazon.com/blogs/industries/beyond-the-copilot-why-financial-institutions-need-governed-ai-on-agentcore/"
-    },
-    {
-        "title": "Your guide to Retail and Consumer Goods at re:Invent 2026",
-        "link": "https://aws.amazon.com/blogs/industries/your-guide-to-retail-and-consumer-goods-at-reinvent-2026/"
     }
 ]

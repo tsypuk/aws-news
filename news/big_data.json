@@ -1,5 +1,17 @@
 [
     {
+        "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+        "link": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/"
+    },
+    {
+        "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
+        "link": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/"
+    },
+    {
+        "title": "A decade of Amazon Redshift at Flutter UKI",
+        "link": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/"
+    },
+    {
         "title": "Manage Amazon Redshift multi-warehouse access with an entitlement table",
         "link": "https://aws.amazon.com/blogs/big-data/manage-amazon-redshift-multi-warehouse-access-with-an-entitlement-table/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Long-term Amazon Redshift observability with Datadog and Amazon S3 Tables",
         "link": "https://aws.amazon.com/blogs/big-data/long-term-amazon-redshift-observability-with-datadog-and-amazon-s3-tables/"
-    },
-    {
-        "title": "Orchestrate DuckDB analytics pipelines with Amazon MWAA",
-        "link": "https://aws.amazon.com/blogs/big-data/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/"
-    },
-    {
-        "title": "Introducing Amazon OpenSearch Memory: Persistent memory for AI agents",
-        "link": "https://aws.amazon.com/blogs/big-data/introducing-amazon-opensearch-memory-persistent-memory-for-ai-agents/"
-    },
-    {
-        "title": "Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL",
-        "link": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/"
     }
 ]
