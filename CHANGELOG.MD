@@ -6,11 +6,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
-## [0.1.0](https://github.com/tsypuk/aws-news/releases/tag/ver-2026-12-100.1.0) - 2026-12-10
+## [0.1.0](https://github.com/tsypuk/aws-news/releases/tag/ver-2026-12-110.1.0) - 2026-12-11
 
-<small>[Compare with first commit](https://github.com/tsypuk/aws-news/compare/96f23dcde4d852374f83ca2490d8e5da80e8f3c8...ver-2026-12-10)</small>
+<small>[Compare with first commit](https://github.com/tsypuk/aws-news/compare/6c10081809aa4aa80bdfb16e204d2ef9330dc3cb...ver-2026-12-11)</small>
 
 ### Docs
 
-- updated AWS news - architecture,big_data,devops,industries,machine_learning,media - 2026-12-10 ([024ba60](https://github.com/tsypuk/aws-news/commit/024ba602ca775395d40ed5b3a266e099b57b9424) by Roman Tsypuk).
+- updated AWS news - big_data,compute,contact_center,database,game_tech,hpc,industries,machine_learning,messaging_and_targeting,public_sector,security_identity_complience - 2026-12-11 ([b2162c4](https://github.com/tsypuk/aws-news/commit/b2162c429cd5a5dfc1807ee6f7bf70241c48d448) by Roman Tsypuk).
 
