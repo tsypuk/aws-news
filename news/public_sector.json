@@ -1,5 +1,9 @@
 [
     {
+        "title": "IDEMIA Civil Identity modernizes state identity systems faster with Kiro",
+        "link": "https://aws.amazon.com/blogs/publicsector/idemia-civil-identity-modernizes-state-identity-systems-faster-with-kiro/"
+    },
+    {
         "title": "Prepare for FedRAMP 20x Class A Certification with your GovRAMP assessment on AWS",
         "link": "https://aws.amazon.com/blogs/publicsector/prepare-for-fedramp-20x-class-a-certification-with-your-govramp-assessment-on-aws/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Secure the handoff: A delegation audit for Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/publicsector/secure-the-handoff-a-delegation-audit-for-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Verify software supply chain security using AWS Nitro cryptographic verification",
-        "link": "https://aws.amazon.com/blogs/publicsector/verify-software-supply-chain-security-using-aws-nitro-cryptographic-verification/"
     }
 ]

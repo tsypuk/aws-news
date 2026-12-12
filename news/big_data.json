@@ -1,5 +1,9 @@
 [
     {
+        "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+        "link": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/"
+    },
+    {
         "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
         "link": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Introducing automatic version upgrades for AWS Glue jobs",
         "link": "https://aws.amazon.com/blogs/big-data/introducing-automatic-version-upgrades-for-aws-glue-jobs/"
-    },
-    {
-        "title": "Long-term Amazon Redshift observability with Datadog and Amazon S3 Tables",
-        "link": "https://aws.amazon.com/blogs/big-data/long-term-amazon-redshift-observability-with-datadog-and-amazon-s3-tables/"
     }
 ]

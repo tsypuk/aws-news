@@ -1,5 +1,9 @@
 [
     {
+        "title": "Announcing default socket timeouts for AWS SDKs and Tools",
+        "link": "https://aws.amazon.com/blogs/developer/announcing-default-socket-timeouts-for-aws-sdks-and-tools/"
+    },
+    {
         "title": "Announcing AWS Common Runtime (CRT) v1.0.0",
         "link": "https://aws.amazon.com/blogs/developer/announcing-aws-common-runtime-crt-v1-0-0/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Announcing General Availability of DynamoDB Mapper for Kotlin",
         "link": "https://aws.amazon.com/blogs/developer/announcing-general-availability-of-dynamodb-mapper-for-kotlin/"
-    },
-    {
-        "title": "AWS Durable Execution SDK for .NET now Generally Available",
-        "link": "https://aws.amazon.com/blogs/developer/aws-durable-execution-sdk-for-net-now-generally-available/"
     }
 ]
