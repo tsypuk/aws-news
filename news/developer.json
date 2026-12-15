@@ -1,5 +1,9 @@
 [
     {
+        "title": "Improving credential refresh resilience in AWS SDKs and Tools",
+        "link": "https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/"
+    },
+    {
         "title": "Announcing default socket timeouts for AWS SDKs and Tools",
         "link": "https://aws.amazon.com/blogs/developer/announcing-default-socket-timeouts-for-aws-sdks-and-tools/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "AWS Tools Installer V2 is Now Generally Available",
         "link": "https://aws.amazon.com/blogs/developer/aws-tools-installer-v2-is-now-generally-available/"
-    },
-    {
-        "title": "Announcing General Availability of DynamoDB Mapper for Kotlin",
-        "link": "https://aws.amazon.com/blogs/developer/announcing-general-availability-of-dynamodb-mapper-for-kotlin/"
     }
 ]

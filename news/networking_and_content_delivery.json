@@ -1,5 +1,9 @@
 [
     {
+        "title": "Introducing Amazon VPC SSE connect for AWS Transit Gateway and AWS Cloud WAN",
+        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-amazon-vpc-sse-connect-for-aws-transit-gateway-and-aws-cloud-wan/"
+    },
+    {
         "title": "How Showpad simplified multi-account networking with Amazon VPC Lattice",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-showpad-simplified-multi-account-networking-with-amazon-vpc-lattice/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Monitoring global traffic with AWS Cloud WAN Flow Logs",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/monitoring-global-traffic-with-aws-cloud-wan-flow-logs/"
-    },
-    {
-        "title": "Authenticate external gRPC clients with Amazon VPC Lattice",
-        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/authenticate-external-grpc-clients-with-amazon-vpc-lattice/"
     }
 ]

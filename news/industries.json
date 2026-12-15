@@ -1,5 +1,21 @@
 [
     {
+        "title": "How TGS moved 100+ PB of seismic data to AWS at 2 PB per day with zero loss",
+        "link": "https://aws.amazon.com/blogs/industries/how-tgs-moved-100-pb-of-seismic-data-to-aws-at-2-pb-per-day-with-zero-loss/"
+    },
+    {
+        "title": "Fine-tuning and serving Open Telco (OTel) models on AWS Trainium",
+        "link": "https://aws.amazon.com/blogs/industries/fine-tuning-and-serving-open-telco-otel-models-on-aws-trainium/"
+    },
+    {
+        "title": "re:Invent 2026 for healthcare and life sciences: Building the foundation for trusted AI",
+        "link": "https://aws.amazon.com/blogs/industries/reinvent-2026-for-healthcare-and-life-sciences-building-the-foundation-for-trusted-ai/"
+    },
+    {
+        "title": "How EchoStar put AI in every employee\u2019s hands with AWS Quick",
+        "link": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/"
+    },
+    {
         "title": "Reviewing energy operation decisions with AWS Quick for industries",
         "link": "https://aws.amazon.com/blogs/industries/reviewing-energy-operation-decisions-with-aws-quick-for-industries/"
     },
@@ -22,21 +38,5 @@
     {
         "title": "Navigating the EU AI Act\u2019s high-risk rules with Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/industries/navigating-the-eu-ai-acts-high-risk-rules-with-amazon-bedrock/"
-    },
-    {
-        "title": "How Piramal Finance built dynamic authorization of external APIs on AWS",
-        "link": "https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/"
-    },
-    {
-        "title": "The Trade Desk\u2019s Cloud Journey: AI-Assisted Optimization to AI Agents",
-        "link": "https://aws.amazon.com/blogs/industries/the-trade-desks-cloud-journey-ai-assisted-optimization-to-ai-agents/"
-    },
-    {
-        "title": "How publishers can prepare their content for AI monetization on AWS",
-        "link": "https://aws.amazon.com/blogs/industries/how-publishers-can-prepare-their-content-for-ai-monetization-on-aws/"
-    },
-    {
-        "title": "Introducing AWS RTB Fabric Modules available through AWS Marketplace: AdTech partner intelligence, inline in the bid path",
-        "link": "https://aws.amazon.com/blogs/industries/introducing-aws-rtb-fabric-modules-available-through-aws-marketplace-adtech-partner-intelligence-inline-in-the-bid-path/"
     }
 ]

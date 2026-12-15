@@ -1,5 +1,9 @@
 [
     {
+        "title": "Reducing Windows container launch times on Amazon EKS and Amazon ECS",
+        "link": "https://aws.amazon.com/blogs/containers/reducing-windows-container-launch-times-on-amazon-eks-and-amazon-ecs/"
+    },
+    {
         "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
         "link": "https://aws.amazon.com/blogs/containers/scaling-llm-inference-faster-on-amazon-eks-with-nvidia-modelexpress-and-efa/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "AWS Nitro Sandboxes: Hardware-enforced workload isolation on Amazon EKS",
         "link": "https://aws.amazon.com/blogs/containers/aws-nitro-sandboxes-hardware-enforced-workload-isolation-on-amazon-eks/"
-    },
-    {
-        "title": "Deep dive: Auto scaling response times on Amazon ECS",
-        "link": "https://aws.amazon.com/blogs/containers/deep-dive-auto-scaling-response-times-on-amazon-ecs/"
     }
 ]
