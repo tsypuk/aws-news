@@ -1,5 +1,9 @@
 [
     {
+        "title": "From Qubit Control to Error Correction: Building an Open-Source FPGA System for Sub-Microsecond Decoding Feedback",
+        "link": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback/"
+    },
+    {
         "title": "Using AI agents with Amazon Braket",
         "link": "https://aws.amazon.com/blogs/quantum-computing/using-ai-agents-with-amazon-braket/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "A framework for quantum-classical integration decisions",
         "link": "https://aws.amazon.com/blogs/quantum-computing/a-framework-for-quantum-classical-integration-decisions/"
-    },
-    {
-        "title": "Explore NVIDIA CUDA-Q Applications Hub and Academic Library with Amazon Braket",
-        "link": "https://aws.amazon.com/blogs/quantum-computing/explore-nvidia-cuda-q-applications-hub-and-academic-library-with-amazon-braket/"
     }
 ]

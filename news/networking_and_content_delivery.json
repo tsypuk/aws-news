@@ -1,5 +1,9 @@
 [
     {
+        "title": "Introducing AWS Cloud WAN Dry Run",
+        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-aws-cloud-wan-dry-run/"
+    },
+    {
         "title": "Introducing Amazon VPC SSE connect for AWS Transit Gateway and AWS Cloud WAN",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-amazon-vpc-sse-connect-for-aws-transit-gateway-and-aws-cloud-wan/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Building a unidirectional edge layer for third-party connectivity on AWS with Amazon VPC Lattice",
         "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/building-a-unidirectional-edge-layer-for-third-party-connectivity-on-aws-with-amazon-vpc-lattice/"
-    },
-    {
-        "title": "Monitoring global traffic with AWS Cloud WAN Flow Logs",
-        "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/monitoring-global-traffic-with-aws-cloud-wan-flow-logs/"
     }
 ]
