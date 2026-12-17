@@ -1,5 +1,9 @@
 [
     {
+        "title": "Patch PowerShell functions with customer-managed runtimes on AWS Lambda",
+        "link": "https://aws.amazon.com/blogs/developer/patch-powershell-functions-with-customer-managed-runtimes-on-aws-lambda/"
+    },
+    {
         "title": "Improving credential refresh resilience in AWS SDKs and Tools",
         "link": "https://aws.amazon.com/blogs/developer/improving-credential-refresh-resilience-in-aws-sdks-and-tools/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Building and Deploying .NET AI Agents with Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "AWS Tools Installer V2 is Now Generally Available",
-        "link": "https://aws.amazon.com/blogs/developer/aws-tools-installer-v2-is-now-generally-available/"
     }
 ]

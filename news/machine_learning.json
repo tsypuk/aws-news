@@ -1,5 +1,17 @@
 [
     {
+        "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+        "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    },
+    {
+        "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    },
+    {
+        "title": "Trust in Depth at work: Let agents do more, on your terms",
+        "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
+    },
+    {
         "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "How GUESS builds shoppable looks with Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
-    },
-    {
-        "title": "Enable safe agentic payments through your agent with AgentCore payments",
-        "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
-    },
-    {
-        "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-        "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
-    },
-    {
-        "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
-        "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
     }
 ]

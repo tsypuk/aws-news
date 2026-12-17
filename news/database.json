@@ -1,5 +1,9 @@
 [
     {
+        "title": "Announcing Valkey 9.2 for Amazon ElastiCache",
+        "link": "https://aws.amazon.com/blogs/database/announcing-valkey-9-2-for-amazon-elasticache/"
+    },
+    {
         "title": "Protect Aurora DSQL clusters with point-in-time recovery",
         "link": "https://aws.amazon.com/blogs/database/protect-aurora-dsql-clusters-with-point-in-time-recovery/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Announcing distributed KV caching for self-hosted LLMs with Amazon ElastiCache",
         "link": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/"
-    },
-    {
-        "title": "How to use Amazon Aurora DSQL audit logs",
-        "link": "https://aws.amazon.com/blogs/database/how-to-use-amazon-aurora-dsql-audit-logs/"
     }
 ]

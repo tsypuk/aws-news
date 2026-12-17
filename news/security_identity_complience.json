@@ -1,5 +1,13 @@
 [
     {
+        "title": "What to do when you suspect a security event in your AWS account",
+        "link": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/"
+    },
+    {
+        "title": "Accelerating PQC migration on AWS",
+        "link": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/"
+    },
+    {
         "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
         "link": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Introducing AWS Network Firewall Next Generation policy",
         "link": "https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/"
-    },
-    {
-        "title": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
-        "link": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/"
-    },
-    {
-        "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
-        "link": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/"
     }
 ]
