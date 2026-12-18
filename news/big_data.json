@@ -1,5 +1,9 @@
 [
     {
+        "title": "Inside the Amazon OpenSearch Service optimized engine",
+        "link": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/"
+    },
+    {
         "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
         "link": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "How Moonfrog scales analytics and lowers query cost with Amazon Redshift RG instances",
         "link": "https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/"
-    },
-    {
-        "title": "Guardrails and cost control for your agentic workloads with Amazon Redshift",
-        "link": "https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/"
     }
 ]

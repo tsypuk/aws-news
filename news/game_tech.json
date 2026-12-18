@@ -1,5 +1,9 @@
 [
     {
+        "title": "Sizing Lore on AWS: What it costs and how it scales",
+        "link": "https://aws.amazon.com/blogs/gametech/sizing-lore-on-aws-what-it-costs-and-how-it-scales/"
+    },
+    {
         "title": "Faster Unreal Engine servers on AWS Graviton with Amazon GameLift Servers",
         "link": "https://aws.amazon.com/blogs/gametech/faster-unreal-engine-servers-on-aws-graviton-with-amazon-gamelift-servers/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Building a mobile streaming experience with Amazon GameLift Streams",
         "link": "https://aws.amazon.com/blogs/gametech/building-a-mobile-streaming-experience-with-amazon-gamelift-streams/"
-    },
-    {
-        "title": "How Agentic AI Is Transforming Game Infrastructure Management",
-        "link": "https://aws.amazon.com/blogs/gametech/how-agentic-ai-is-transforming-game-infrastructure-management/"
     }
 ]

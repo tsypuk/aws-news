@@ -1,5 +1,9 @@
 [
     {
+        "title": "Custom Test Templates: Validate resilience your way with the next generation of AWS Resilience Hub",
+        "link": "https://aws.amazon.com/blogs/mt/custom-test-templates-validate-resilience-your-way-with-the-next-generation-of-aws-resilience-hub/"
+    },
+    {
         "title": "Governing your AI workloads on AWS at scale: operating model, account foundation, and agent access",
         "link": "https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Find your logging gaps before they become compliance gaps with CloudTrail Data Event Coverage",
         "link": "https://aws.amazon.com/blogs/mt/find-your-logging-gaps-before-they-become-compliance-gaps-with-cloudtrail-data-event-coverage/"
-    },
-    {
-        "title": "Tag Editor moves to AWS Resource Explorer: bulk-tag resources across Regions",
-        "link": "https://aws.amazon.com/blogs/mt/tag-editor-moves-to-aws-resource-explorer-bulk-tag-resources-across-regions/"
     }
 ]
