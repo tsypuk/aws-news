@@ -1,5 +1,9 @@
 [
     {
+        "title": "Single sign-on to the AWS console in Amazon WorkSpaces Applications",
+        "link": "https://aws.amazon.com/blogs/desktop-and-application-streaming/single-sign-on-to-the-aws-console-in-amazon-workspaces-applications/"
+    },
+    {
         "title": "Amazon WorkSpaces at re:Invent 2026: Thank You, and What\u2019s Next",
         "link": "https://aws.amazon.com/blogs/desktop-and-application-streaming/amazon-workspaces-at-reinvent-2026-thank-you-and-whats-next/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Amazon WorkSpaces Personal: A modern management approach with Microsoft Entra ID and Intune",
         "link": "https://aws.amazon.com/blogs/desktop-and-application-streaming/amazon-workspaces-personal-a-modern-management-approach-with-microsoft-entra-id-and-intune/"
-    },
-    {
-        "title": "Dynamic multi-group entitlements in WorkSpaces applications with Entra ID",
-        "link": "https://aws.amazon.com/blogs/desktop-and-application-streaming/dynamic-multi-group-entitlements-in-workspaces-applications-with-entra-id/"
     }
 ]

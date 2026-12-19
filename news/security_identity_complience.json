@@ -1,5 +1,13 @@
 [
     {
+        "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+        "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/"
+    },
+    {
+        "title": "Managing vulnerabilities across the software lifecycle on AWS",
+        "link": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/"
+    },
+    {
         "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "ICYMI: October 2026 @AWS Security",
         "link": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/"
-    },
-    {
-        "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
-        "link": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/"
-    },
-    {
-        "title": "Reduce operational overhead by migrating from AWS CloudHSM to AWS KMS",
-        "link": "https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/"
     }
 ]

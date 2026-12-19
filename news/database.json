@@ -1,5 +1,9 @@
 [
     {
+        "title": "Monitor Amazon RDS for Db2 with CloudWatch Database Insights",
+        "link": "https://aws.amazon.com/blogs/database/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/"
+    },
+    {
         "title": "Database cluster groups for Amazon Aurora is now available in preview",
         "link": "https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache",
         "link": "https://aws.amazon.com/blogs/database/monitor-valkey-clusters-with-opentelemetry-metrics-in-amazon-elasticache/"
-    },
-    {
-        "title": "Amazon ElastiCache Serverless turns three",
-        "link": "https://aws.amazon.com/blogs/database/amazon-elasticache-serverless-turns-three/"
     }
 ]

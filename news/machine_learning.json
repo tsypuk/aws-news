@@ -1,5 +1,17 @@
 [
     {
+        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
+    {
+        "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+        "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+    },
+    {
+        "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+    },
+    {
         "title": "Build and refine dashboards through conversation in AWS Quick",
         "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
         "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
-    },
-    {
-        "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
-    },
-    {
-        "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-        "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
     }
 ]
