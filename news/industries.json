@@ -1,5 +1,9 @@
 [
     {
+        "title": "How Lumos automates secure key management and rotation",
+        "link": "https://aws.amazon.com/blogs/industries/how-lumos-automates-secure-key-management-and-rotation/"
+    },
+    {
         "title": "How TGS moved 100+ PB of seismic data to AWS at 2 PB per day with zero loss",
         "link": "https://aws.amazon.com/blogs/industries/how-tgs-moved-100-pb-of-seismic-data-to-aws-at-2-pb-per-day-with-zero-loss/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "AWS Quick for life sciences: Specialized AI for research teams",
         "link": "https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/"
-    },
-    {
-        "title": "Navigating the EU AI Act\u2019s high-risk rules with Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/industries/navigating-the-eu-ai-acts-high-risk-rules-with-amazon-bedrock/"
     }
 ]

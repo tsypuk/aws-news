@@ -1,5 +1,9 @@
 [
     {
+        "title": "Announcing the developer preview of the AWS SDK for PHP v4",
+        "link": "https://aws.amazon.com/blogs/developer/announcing-the-developer-preview-of-the-aws-sdk-for-php-v4/"
+    },
+    {
         "title": "Patch PowerShell functions with customer-managed runtimes on AWS Lambda",
         "link": "https://aws.amazon.com/blogs/developer/patch-powershell-functions-with-customer-managed-runtimes-on-aws-lambda/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Announcing response streaming for .NET on AWS Lambda",
         "link": "https://aws.amazon.com/blogs/developer/announcing-response-streaming-for-net-on-aws-lambda/"
-    },
-    {
-        "title": "Building and Deploying .NET AI Agents with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/"
     }
 ]

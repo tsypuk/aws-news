@@ -1,5 +1,33 @@
 [
     {
+        "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+        "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+    },
+    {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    },
+    {
+        "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+    },
+    {
+        "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+        "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/"
+    },
+    {
+        "title": "Cyber security LLM training and long-context inference at TrendAI",
+        "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+    },
+    {
+        "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+        "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+    },
+    {
         "title": "Introducing GLM 5.4 on Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
     },
@@ -50,33 +78,5 @@
     {
         "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
-    },
-    {
-        "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
-    },
-    {
-        "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-        "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
-    },
-    {
-        "title": "When answering isn\u2019t enough: Moving from Q&A to chat agents in AWS Quick",
-        "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"
-    },
-    {
-        "title": "Harness engineering in practice: moving Deep Insight from development to production",
-        "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
-    },
-    {
-        "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-        "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
-    },
-    {
-        "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-        "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
     }
 ]
