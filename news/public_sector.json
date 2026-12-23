@@ -1,5 +1,21 @@
 [
     {
+        "title": "How NORAD Tracks Santa handles Christmas Eve calls with Amazon Connect",
+        "link": "https://aws.amazon.com/blogs/publicsector/how-norad-tracks-santa-handles-christmas-eve-calls-with-amazon-connect/"
+    },
+    {
+        "title": "Part 2: Best practices for reducing cross-AZ charges when using AWS Transit Gateway",
+        "link": "https://aws.amazon.com/blogs/publicsector/part-2-best-practices-for-reducing-cross-az-charges-when-using-aws-transit-gateway/"
+    },
+    {
+        "title": "Part 1: Best practices for reducing cross-AZ and NAT gateway charges in Amazon VPC",
+        "link": "https://aws.amazon.com/blogs/publicsector/part-1-best-practices-for-reducing-cross-az-and-nat-gateway-charges-in-amazon-vpc/"
+    },
+    {
+        "title": "Your AI risk could be a disguised HCLS access-control problem",
+        "link": "https://aws.amazon.com/blogs/publicsector/your-ai-risk-could-be-a-disguised-hcls-access-control-problem/"
+    },
+    {
         "title": "Four flywheels: How government compounds agentic capability",
         "link": "https://aws.amazon.com/blogs/publicsector/four-flywheels-how-government-compounds-agentic-capability/"
     },
@@ -62,21 +78,5 @@
     {
         "title": "How NASWA scales real-time labor market insights with AWS generative AI",
         "link": "https://aws.amazon.com/blogs/publicsector/how-naswa-scales-real-time-labor-market-insights-with-aws-generative-ai/"
-    },
-    {
-        "title": "Infrastructure migrations, cleared for takeoff: AWS Transform and Outposts expand into AWS GovCloud (US)",
-        "link": "https://aws.amazon.com/blogs/publicsector/infrastructure-migrations-cleared-for-takeoff-aws-transform-and-outposts-expand-into-aws-govcloud-us/"
-    },
-    {
-        "title": "Decoding DoD cybersecurity: CMMC, DFARS, and FedRAMP Equivalence demystified",
-        "link": "https://aws.amazon.com/blogs/publicsector/decoding-dod-cybersecurity-cmmc-dfars-and-fedramp-equivalence-demystified/"
-    },
-    {
-        "title": "Decoding DoD cybersecurity: Compliance guide for DIB organizations",
-        "link": "https://aws.amazon.com/blogs/publicsector/decoding-dod-cybersecurity-compliance-guide-for-dib-organizations/"
-    },
-    {
-        "title": "How Zimmer Biomet accelerated in silico clinical trials more than 1,000x with AWS",
-        "link": "https://aws.amazon.com/blogs/publicsector/how-zimmer-biomet-accelerated-in-silico-clinical-trials-more-than-1000x-with-aws/"
     }
 ]

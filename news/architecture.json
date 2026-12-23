@@ -1,5 +1,9 @@
 [
     {
+        "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/"
+    },
+    {
         "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
         "link": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
         "link": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/"
-    },
-    {
-        "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
-        "link": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/"
     }
 ]

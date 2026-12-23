@@ -1,5 +1,33 @@
 [
     {
+        "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+        "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+    },
+    {
+        "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"
+    },
+    {
+        "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+    },
+    {
+        "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+    },
+    {
+        "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+        "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+    },
+    {
+        "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/"
+    },
+    {
         "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
         "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
     },
@@ -50,33 +78,5 @@
     {
         "title": "How operations teams use AWS Quick to achieve operational excellence",
         "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"
-    },
-    {
-        "title": "Where to split large models across GPU nodes, Part 1: Training",
-        "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
-    },
-    {
-        "title": "Where to split large models across GPU nodes, Part 2: Inference",
-        "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
-    },
-    {
-        "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-        "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
-    },
-    {
-        "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-        "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
-    },
-    {
-        "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
-    },
-    {
-        "title": "Trust in Depth at work: Let agents do more, on your terms",
-        "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
-    },
-    {
-        "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
     }
 ]
