@@ -1,5 +1,21 @@
 [
     {
+        "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+    },
+    {
+        "title": "Seattle\u2019s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+        "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/"
+    },
+    {
+        "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+        "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"
+    },
+    {
         "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
         "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
     },
@@ -62,21 +78,5 @@
     {
         "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
         "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
-    },
-    {
-        "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Build and refine dashboards through conversation in AWS Quick",
-        "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"
-    },
-    {
-        "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-        "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
-    },
-    {
-        "title": "How operations teams use AWS Quick to achieve operational excellence",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"
     }
 ]

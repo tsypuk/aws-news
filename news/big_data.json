@@ -1,5 +1,17 @@
 [
     {
+        "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+        "link": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
+    },
+    {
+        "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+        "link": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/"
+    },
+    {
+        "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+        "link": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/"
+    },
+    {
         "title": "Inside the Amazon OpenSearch Service optimized engine",
         "link": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "How Twilio modernized billing at 70% lower cost with Amazon Redshift",
         "link": "https://aws.amazon.com/blogs/big-data/how-twilio-modernized-billing-at-70-lower-cost-with-amazon-redshift/"
-    },
-    {
-        "title": "Understanding and optimizing materialized views in Amazon Redshift",
-        "link": "https://aws.amazon.com/blogs/big-data/understanding-and-optimizing-materialized-views-in-amazon-redshift/"
-    },
-    {
-        "title": "Introducing Amazon EMR Serverless Flex: Run non-urgent Spark jobs at a discount",
-        "link": "https://aws.amazon.com/blogs/big-data/introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs-at-a-discount/"
-    },
-    {
-        "title": "How Moonfrog scales analytics and lowers query cost with Amazon Redshift RG instances",
-        "link": "https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/"
     }
 ]

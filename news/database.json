@@ -1,5 +1,9 @@
 [
     {
+        "title": "Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics",
+        "link": "https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/"
+    },
+    {
         "title": "Monitor Amazon RDS for Db2 with CloudWatch Database Insights",
         "link": "https://aws.amazon.com/blogs/database/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Performance impact of excessive logging in Amazon Aurora PostgreSQL",
         "link": "https://aws.amazon.com/blogs/database/performance-impact-of-excessive-logging-in-amazon-aurora-postgresql/"
-    },
-    {
-        "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache",
-        "link": "https://aws.amazon.com/blogs/database/monitor-valkey-clusters-with-opentelemetry-metrics-in-amazon-elasticache/"
     }
 ]

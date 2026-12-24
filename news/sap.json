@@ -28,10 +28,6 @@
         "link": "https://aws.amazon.com/blogs/awsforsap/expanding-amazons-supply-chain-capabilities-for-sap-customers-multi-channel-fulfillment-accelerator/"
     },
     {
-        "title": "How Toyota Built BasisPilot \u2013 an AI Assisted SAP Operations Platform on AWS",
-        "link": "https://aws.amazon.com/blogs/awsforsap/how-toyota-built-basispilot-an-ai-assisted-sap-operations-platform-on-aws/"
-    },
-    {
         "title": "Spec first: spec-driven development for SAP ABAP",
         "link": "https://aws.amazon.com/blogs/awsforsap/spec-driven-development-for-sap-abap/"
     },
@@ -78,5 +74,9 @@
     {
         "title": "How Rivian Accelerated Finance Operations with AI Agents on Amazon Bedrock",
         "link": "https://aws.amazon.com/blogs/awsforsap/how-rivian-accelerated-finance-operations-with-ai-agents-on-amazon-bedrock/"
+    },
+    {
+        "title": "Implement mTLS authentication with Amazon CloudFront for SAP S/4HANA",
+        "link": "https://aws.amazon.com/blogs/awsforsap/implement-mtls-authentication-with-amazon-cloudfront-for-sap-s-4hana/"
     }
 ]

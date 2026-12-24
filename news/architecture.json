@@ -1,5 +1,9 @@
 [
     {
+        "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+        "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+    },
+    {
         "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "How Zillow runs 100 million daily notifications on AWS Step Functions",
         "link": "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/"
-    },
-    {
-        "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
-        "link": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/"
     }
 ]
