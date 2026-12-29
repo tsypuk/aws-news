@@ -1,5 +1,17 @@
 [
     {
+        "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+    },
+    {
+        "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+        "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+        "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+    },
+    {
         "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Cyber security LLM training and long-context inference at TrendAI",
         "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
-    },
-    {
-        "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-        "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
-    },
-    {
-        "title": "Introducing GLM 5.4 on Amazon Bedrock",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
-    },
-    {
-        "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-        "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
     }
 ]

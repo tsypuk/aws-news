@@ -1,5 +1,9 @@
 [
     {
+        "title": "Scale GPU-accelerated Android virtual devices on AWS with remote GPU",
+        "link": "https://aws.amazon.com/blogs/industries/scale-gpu-accelerated-android-virtual-devices-on-aws-with-remote-gpu/"
+    },
+    {
         "title": "Agent sprawl: Guardrails for a growing AI agent fleet",
         "link": "https://aws.amazon.com/blogs/industries/agent-sprawl-guardrails-for-a-growing-ai-agent-fleet/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "How Invesco cut Kubernetes troubleshooting from 30 minutes to seconds with Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/"
-    },
-    {
-        "title": "Make smarter media investments with Automotive Customer Intelligence in AWS Quick",
-        "link": "https://aws.amazon.com/blogs/industries/make-smarter-media-investments-with-automotive-customer-intelligence-in-aws-quick/"
     }
 ]

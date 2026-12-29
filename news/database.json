@@ -1,5 +1,13 @@
 [
     {
+        "title": "Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized",
+        "link": "https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/"
+    },
+    {
+        "title": "Keep logical replication slots across RDS for PostgreSQL upgrades",
+        "link": "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/"
+    },
+    {
         "title": "Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics",
         "link": "https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Securing multi-team Amazon Neptune with tag-based access control",
         "link": "https://aws.amazon.com/blogs/database/securing-multi-team-amazon-neptune-with-tag-based-access-control/"
-    },
-    {
-        "title": "AWS positioned highest in Ability to Execute in new Gartner Magic Quadrant for Cloud Operational Database Management Systems",
-        "link": "https://aws.amazon.com/blogs/database/aws-positioned-highest-in-ability-to-execute-in-new-gartner-magic-quadrant-for-cloud-operational-database-management-systems/"
-    },
-    {
-        "title": "Performance impact of excessive logging in Amazon Aurora PostgreSQL",
-        "link": "https://aws.amazon.com/blogs/database/performance-impact-of-excessive-logging-in-amazon-aurora-postgresql/"
     }
 ]
