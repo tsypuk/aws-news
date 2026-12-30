@@ -1,5 +1,9 @@
 [
     {
+        "title": "Run an always-on coding agent with Kiro Crew on Amazon Lightsail",
+        "link": "https://aws.amazon.com/blogs/compute/run-an-always-on-coding-agent-with-kiro-crew-on-amazon-lightsail/"
+    },
+    {
         "title": "Using CloudEvents with the Amazon EventBridge Custom event bus",
         "link": "https://aws.amazon.com/blogs/compute/using-cloudevents-with-the-amazon-eventbridge-custom-event-bus/"
     },
@@ -74,9 +78,5 @@
     {
         "title": "Nitro Sandboxes: Hardware isolation for every EKS pod, ECS task, and EC2 workload",
         "link": "https://aws.amazon.com/blogs/compute/nitro-sandboxes-hardware-isolation-for-every-eks-pod-ecs-task-and-ec2-workload/"
-    },
-    {
-        "title": "Serverless ICYMI Q3 2026",
-        "link": "https://aws.amazon.com/blogs/compute/serverless-icymi-q3-2026/"
     }
 ]

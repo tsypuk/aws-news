@@ -1,5 +1,13 @@
 [
     {
+        "title": "Reuse Layer: What compounds when AI engineers leave the room",
+        "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/"
+    },
+    {
+        "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+        "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+    },
+    {
         "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
         "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
     },
@@ -70,13 +78,5 @@
     {
         "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
         "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
-    },
-    {
-        "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-        "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/"
-    },
-    {
-        "title": "Cyber security LLM training and long-context inference at TrendAI",
-        "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
     }
 ]
