@@ -1,5 +1,17 @@
 [
     {
+        "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 3",
+        "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/"
+    },
+    {
+        "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 2",
+        "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/"
+    },
+    {
+        "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 1",
+        "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/"
+    },
+    {
         "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
         "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Modular regression testing framework built on AWS for large-scale systems",
         "link": "https://aws.amazon.com/blogs/architecture/modular-regression-testing-framework-built-on-aws-for-large-scale-systems/"
-    },
-    {
-        "title": "Scale distributed AI workloads with Ray and Anyscale on Amazon EC2",
-        "link": "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2/"
-    },
-    {
-        "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
-        "link": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/"
-    },
-    {
-        "title": "How Zillow runs 100 million daily notifications on AWS Step Functions",
-        "link": "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/"
     }
 ]

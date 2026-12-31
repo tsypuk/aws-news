@@ -1,281 +1,281 @@
 [
     {
         "name": "architecture",
-        "size": 4800,
-        "timestamp": 1798609178.758076,
-        "utc": "2026-12-30T05:39:38.758076+00:00",
-        "hash": "f0d41a9c7cfc6bf754c2fa9437ad9264e40fb18d594328dccd4cd850223870dc",
+        "size": 4855,
+        "timestamp": 1798695660.1575615,
+        "utc": "2026-12-31T05:41:00.157562+00:00",
+        "hash": "36d7749cb7b3c224ff2e6ef647d7200f71e82cf6dce56df93c1bdf416f35f679",
         "path": "https://tsypuk.github.io/aws-news/news/architecture.json"
     },
     {
         "name": "aws_cost_management",
         "size": 2,
-        "timestamp": 1798609178.7981322,
-        "utc": "2026-12-30T05:39:38.798132+00:00",
+        "timestamp": 1798695660.2084012,
+        "utc": "2026-12-31T05:41:00.208401+00:00",
         "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "path": "https://tsypuk.github.io/aws-news/news/aws_cost_management.json"
     },
     {
         "name": "aws_partner_network",
         "size": 4334,
-        "timestamp": 1798609179.0614948,
-        "utc": "2026-12-30T05:39:39.061495+00:00",
+        "timestamp": 1798695660.4056644,
+        "utc": "2026-12-31T05:41:00.405664+00:00",
         "hash": "dd2b42f0af5c4ce2f7ae4197ce413fdf11751cbe6f963a437e9a87df7acae51a",
         "path": "https://tsypuk.github.io/aws-news/news/aws_partner_network.json"
     },
     {
         "name": "aws_marketplace",
         "size": 4861,
-        "timestamp": 1798609179.2981899,
-        "utc": "2026-12-30T05:39:39.298190+00:00",
+        "timestamp": 1798695660.5872478,
+        "utc": "2026-12-31T05:41:00.587248+00:00",
         "hash": "2da80181e8400542f55568859ad31c0293a4e99816b3c8ea0033f6c06ebf0b60",
         "path": "https://tsypuk.github.io/aws-news/news/aws_marketplace.json"
     },
     {
         "name": "aws_news",
         "size": 4843,
-        "timestamp": 1798609179.4649596,
-        "utc": "2026-12-30T05:39:39.464960+00:00",
+        "timestamp": 1798695660.7294579,
+        "utc": "2026-12-31T05:41:00.729458+00:00",
         "hash": "18b975e55bd81f1cb2601ab727b9b5ea1b4f89d28b9bad9a518589ac9a96f90d",
         "path": "https://tsypuk.github.io/aws-news/news/aws_news.json"
     },
     {
         "name": "big_data",
-        "size": 4851,
-        "timestamp": 1798609179.8617806,
-        "utc": "2026-12-30T05:39:39.861781+00:00",
-        "hash": "8752bcd029b3cfb25121b818398b0c8b8607474a86dbd0f59691dc45ef7771db",
+        "size": 4737,
+        "timestamp": 1798695661.0127704,
+        "utc": "2026-12-31T05:41:01.012770+00:00",
+        "hash": "eb1e4c2187312e2cf7b6a35480a3e00484527a6ddb2b5cb764de8a7ca173cdcc",
         "path": "https://tsypuk.github.io/aws-news/news/big_data.json"
     },
     {
         "name": "business_productivity",
         "size": 4879,
-        "timestamp": 1798609179.9952095,
-        "utc": "2026-12-30T05:39:39.995209+00:00",
+        "timestamp": 1798695661.1384182,
+        "utc": "2026-12-31T05:41:01.138418+00:00",
         "hash": "55fb739395301011bc492b49fa855a3b7c6806922add424c7f1003e01d65ea10",
         "path": "https://tsypuk.github.io/aws-news/news/business_productivity.json"
     },
     {
         "name": "compute",
         "size": 4721,
-        "timestamp": 1798609180.2947142,
-        "utc": "2026-12-30T05:39:40.294714+00:00",
+        "timestamp": 1798695661.3585837,
+        "utc": "2026-12-31T05:41:01.358584+00:00",
         "hash": "ea80728ee11229da0346f3c4a7aed07504f92007e8901122602de7d9f2363c52",
         "path": "https://tsypuk.github.io/aws-news/news/compute.json"
     },
     {
         "name": "contact_center",
         "size": 4891,
-        "timestamp": 1798609180.590822,
-        "utc": "2026-12-30T05:39:40.590822+00:00",
+        "timestamp": 1798695661.56813,
+        "utc": "2026-12-31T05:41:01.568130+00:00",
         "hash": "81a30765fe8f7e837df8da74f67375e3c4f6f91aa364467f462cf6b580bf0427",
         "path": "https://tsypuk.github.io/aws-news/news/contact_center.json"
     },
     {
         "name": "containers",
         "size": 2263,
-        "timestamp": 1798609180.7744455,
-        "utc": "2026-12-30T05:39:40.774446+00:00",
+        "timestamp": 1798695661.7225904,
+        "utc": "2026-12-31T05:41:01.722590+00:00",
         "hash": "c55df7bf575a90df8bd0eb7c20fc4993a4753783ff262db217e79d4891c540a0",
         "path": "https://tsypuk.github.io/aws-news/news/containers.json"
     },
     {
         "name": "database",
-        "size": 4815,
-        "timestamp": 1798609181.1337357,
-        "utc": "2026-12-30T05:39:41.133736+00:00",
-        "hash": "0da653eb0c508acfe36ede4247fc1a93e12e699e096e3692c77c7b7998176d91",
+        "size": 4669,
+        "timestamp": 1798695661.9764726,
+        "utc": "2026-12-31T05:41:01.976473+00:00",
+        "hash": "9f4d5013855f6ac1acc7c9efb9d6ab389ec506e5a0bdcf6a9dc5c91cfa624a5c",
         "path": "https://tsypuk.github.io/aws-news/news/database.json"
     },
     {
         "name": "desktop_and_application_streaming",
         "size": 5253,
-        "timestamp": 1798609181.3111246,
-        "utc": "2026-12-30T05:39:41.311125+00:00",
+        "timestamp": 1798695662.1256456,
+        "utc": "2026-12-31T05:41:02.125646+00:00",
         "hash": "23131fb3cc158096d1175ccc85c914eef8cffb8dcd707ff4fa32fb44b00df37d",
         "path": "https://tsypuk.github.io/aws-news/news/desktop_and_application_streaming.json"
     },
     {
         "name": "developer",
         "size": 4288,
-        "timestamp": 1798609181.504696,
-        "utc": "2026-12-30T05:39:41.504696+00:00",
+        "timestamp": 1798695662.2764673,
+        "utc": "2026-12-31T05:41:02.276467+00:00",
         "hash": "1a61a792c8ef222feca8a2447ec7ae0896c050309a5925c1735e1592463bf10f",
         "path": "https://tsypuk.github.io/aws-news/news/developer.json"
     },
     {
         "name": "devops",
         "size": 4698,
-        "timestamp": 1798609181.793518,
-        "utc": "2026-12-30T05:39:41.793518+00:00",
+        "timestamp": 1798695662.49807,
+        "utc": "2026-12-31T05:41:02.498070+00:00",
         "hash": "556c9bb5d4bfd6384cf292403ee4d55ff62fc9e80ec73c5c160fee90ac011f21",
         "path": "https://tsypuk.github.io/aws-news/news/devops.json"
     },
     {
         "name": "enterprise_strategy",
         "size": 4395,
-        "timestamp": 1798609181.9294264,
-        "utc": "2026-12-30T05:39:41.929426+00:00",
+        "timestamp": 1798695662.6121626,
+        "utc": "2026-12-31T05:41:02.612163+00:00",
         "hash": "2bfef76bd880be997fdefe8f0f3b1483cafe6d05ba67e182a8ab9ba60ea47f18",
         "path": "https://tsypuk.github.io/aws-news/news/enterprise_strategy.json"
     },
     {
         "name": "front-end_web_mobile",
         "size": 4521,
-        "timestamp": 1798609182.1618965,
-        "utc": "2026-12-30T05:39:42.161896+00:00",
+        "timestamp": 1798695662.800759,
+        "utc": "2026-12-31T05:41:02.800759+00:00",
         "hash": "f91543184ce56ac6e7ab51401b531f37c90f522b07021cfa04bbf66c3a147a8a",
         "path": "https://tsypuk.github.io/aws-news/news/front-end_web_mobile.json"
     },
     {
         "name": "game_tech",
         "size": 4757,
-        "timestamp": 1798609182.373401,
-        "utc": "2026-12-30T05:39:42.373401+00:00",
+        "timestamp": 1798695662.9611416,
+        "utc": "2026-12-31T05:41:02.961142+00:00",
         "hash": "64428071ed42f3c1ae86ade0973ced9dd65e456f27d442ddaa573d9068f30ffe",
         "path": "https://tsypuk.github.io/aws-news/news/game_tech.json"
     },
     {
         "name": "hpc",
         "size": 4943,
-        "timestamp": 1798609182.585925,
-        "utc": "2026-12-30T05:39:42.585925+00:00",
+        "timestamp": 1798695663.1281576,
+        "utc": "2026-12-31T05:41:03.128158+00:00",
         "hash": "b28366e39c7c5e59c57757407d57059f5580300387358a8f8da15e0ac84acccd",
         "path": "https://tsypuk.github.io/aws-news/news/hpc.json"
     },
     {
         "name": "infra_and_automation",
         "size": 5380,
-        "timestamp": 1798609182.880801,
-        "utc": "2026-12-30T05:39:42.880801+00:00",
+        "timestamp": 1798695663.340258,
+        "utc": "2026-12-31T05:41:03.340258+00:00",
         "hash": "8478dc86f558c9c9809b67b7a31a42cc04cc982f999e7b50196c65772be7958d",
         "path": "https://tsypuk.github.io/aws-news/news/infra_and_automation.json"
     },
     {
         "name": "industries",
         "size": 2334,
-        "timestamp": 1798609183.0323591,
-        "utc": "2026-12-30T05:39:43.032359+00:00",
+        "timestamp": 1798695663.4765182,
+        "utc": "2026-12-31T05:41:03.476518+00:00",
         "hash": "e771f1477904a11c0488dbb346227566fad7ba05bc486f2daf7f06c17b6cbf50",
         "path": "https://tsypuk.github.io/aws-news/news/industries.json"
     },
     {
         "name": "internet_of_things",
         "size": 4674,
-        "timestamp": 1798609183.3513734,
-        "utc": "2026-12-30T05:39:43.351373+00:00",
+        "timestamp": 1798695663.6942475,
+        "utc": "2026-12-31T05:41:03.694247+00:00",
         "hash": "5168310ad52ff237938866f7291f217a54a86660149b7efe56fb510a87a03c39",
         "path": "https://tsypuk.github.io/aws-news/news/internet_of_things.json"
     },
     {
         "name": "machine_learning",
-        "size": 5310,
-        "timestamp": 1798609183.6350434,
-        "utc": "2026-12-30T05:39:43.635043+00:00",
-        "hash": "8a8fdc618ddb3c4cd66a75723b6352628e12c36f2c2d982b8df10f478b1a7e3e",
+        "size": 5376,
+        "timestamp": 1798695663.9039335,
+        "utc": "2026-12-31T05:41:03.903934+00:00",
+        "hash": "9dfc3cfe2e444ffc7d84680e7250a33f6890a3ee48d955d27d3e163509c84e04",
         "path": "https://tsypuk.github.io/aws-news/news/machine_learning.json"
     },
     {
         "name": "media",
         "size": 4575,
-        "timestamp": 1798609183.8907113,
-        "utc": "2026-12-30T05:39:43.890711+00:00",
+        "timestamp": 1798695664.0892553,
+        "utc": "2026-12-31T05:41:04.089255+00:00",
         "hash": "84de86a79263f58ffde7ecb2b741ace8463cf88f17772cb589a118649fc28595",
         "path": "https://tsypuk.github.io/aws-news/news/media.json"
     },
     {
         "name": "messaging_and_targeting",
         "size": 5177,
-        "timestamp": 1798609184.2287133,
-        "utc": "2026-12-30T05:39:44.228713+00:00",
+        "timestamp": 1798695664.332668,
+        "utc": "2026-12-31T05:41:04.332668+00:00",
         "hash": "d963b55319c752b6d45658dda1d7df43d6958d0d1ffd2e0391ba08118f123696",
         "path": "https://tsypuk.github.io/aws-news/news/messaging_and_targeting.json"
     },
     {
         "name": "networking_and_content_delivery",
         "size": 5002,
-        "timestamp": 1798609184.5423489,
-        "utc": "2026-12-30T05:39:44.542349+00:00",
+        "timestamp": 1798695664.5906732,
+        "utc": "2026-12-31T05:41:04.590673+00:00",
         "hash": "093e7ede519035f89d76807c66d32b7f7674a0f21a1248501e8ed866ff158320",
         "path": "https://tsypuk.github.io/aws-news/news/networking_and_content_delivery.json"
     },
     {
         "name": "open_source",
         "size": 4605,
-        "timestamp": 1798609184.7817047,
-        "utc": "2026-12-30T05:39:44.781705+00:00",
+        "timestamp": 1798695664.7652566,
+        "utc": "2026-12-31T05:41:04.765257+00:00",
         "hash": "353c9411276940203e8901c63324bfe95bffa6801bd20d72a4139673b6fb05e8",
         "path": "https://tsypuk.github.io/aws-news/news/open_source.json"
     },
     {
         "name": "public_sector",
-        "size": 4700,
-        "timestamp": 1798609184.983115,
-        "utc": "2026-12-30T05:39:44.983115+00:00",
-        "hash": "b0f810ba19c902c3bb0eeb1576dbc300b5b3d6853cd79eb9f28a0253b7208d2c",
+        "size": 4792,
+        "timestamp": 1798695664.9305797,
+        "utc": "2026-12-31T05:41:04.930580+00:00",
+        "hash": "ffd138824ee3b20d1f77a0aefc77b0a93f01b5d3bb2bd290ffecfda2b529c77a",
         "path": "https://tsypuk.github.io/aws-news/news/public_sector.json"
     },
     {
         "name": "quantum_computing",
         "size": 2527,
-        "timestamp": 1798609185.1180124,
-        "utc": "2026-12-30T05:39:45.118012+00:00",
+        "timestamp": 1798695665.0570033,
+        "utc": "2026-12-31T05:41:05.057003+00:00",
         "hash": "3441573a0b59c69c43ceb4048dc458784ca8e965c3061d7015133ae5fe456f83",
         "path": "https://tsypuk.github.io/aws-news/news/quantum_computing.json"
     },
     {
         "name": "robotics",
         "size": 2150,
-        "timestamp": 1798609185.2418036,
-        "utc": "2026-12-30T05:39:45.241804+00:00",
+        "timestamp": 1798695665.1671488,
+        "utc": "2026-12-31T05:41:05.167149+00:00",
         "hash": "baf4e5670c7101132337b97f24607d3dd8939192f492050db99ca4b06cb941aa",
         "path": "https://tsypuk.github.io/aws-news/news/robotics.json"
     },
     {
         "name": "sap",
         "size": 4769,
-        "timestamp": 1798609185.4670944,
-        "utc": "2026-12-30T05:39:45.467094+00:00",
+        "timestamp": 1798695665.3291059,
+        "utc": "2026-12-31T05:41:05.329106+00:00",
         "hash": "47345e2adf4bb391667131365bc792dabc72672cfbfd111f097424e72225e09a",
         "path": "https://tsypuk.github.io/aws-news/news/sap.json"
     },
     {
         "name": "security_identity_complience",
         "size": 4667,
-        "timestamp": 1798609185.8356905,
-        "utc": "2026-12-30T05:39:45.835690+00:00",
+        "timestamp": 1798695665.5792005,
+        "utc": "2026-12-31T05:41:05.579201+00:00",
         "hash": "af901ac01157ff679a88c4976fba0af2e4c20011373add4cc9905ddbc790f1f8",
         "path": "https://tsypuk.github.io/aws-news/news/security_identity_complience.json"
     },
     {
         "name": "startups",
         "size": 89681,
-        "timestamp": 1798609187.5017333,
-        "utc": "2026-12-30T05:39:47.501733+00:00",
+        "timestamp": 1798695666.5227056,
+        "utc": "2026-12-31T05:41:06.522706+00:00",
         "hash": "40f2041abb7a97afa8c25e253657dc77ea8259f19162dd3924598ff190c09cba",
         "path": "https://tsypuk.github.io/aws-news/news/startups.json"
     },
     {
         "name": "storage",
         "size": 4847,
-        "timestamp": 1798609187.8221815,
-        "utc": "2026-12-30T05:39:47.822181+00:00",
+        "timestamp": 1798695666.7457414,
+        "utc": "2026-12-31T05:41:06.745741+00:00",
         "hash": "877d144aacfcb0da2621c518157e5e558918a8c88383bbe1b736147c06a33535",
         "path": "https://tsypuk.github.io/aws-news/news/storage.json"
     },
     {
         "name": "training_certification",
         "size": 2746,
-        "timestamp": 1798609187.9294937,
-        "utc": "2026-12-30T05:39:47.929494+00:00",
+        "timestamp": 1798695666.8502195,
+        "utc": "2026-12-31T05:41:06.850219+00:00",
         "hash": "b261174785a200ca92dc01556ff9201759f55b7a310fbac6f6220af1f5726ec0",
         "path": "https://tsypuk.github.io/aws-news/news/training_certification.json"
     },
     {
         "name": "windows_on_aws",
         "size": 2494,
-        "timestamp": 1798609188.0901964,
-        "utc": "2026-12-30T05:39:48.090196+00:00",
+        "timestamp": 1798695666.9882805,
+        "utc": "2026-12-31T05:41:06.988281+00:00",
         "hash": "1920fb64ac1f33fcd3ba1dc50d67917342169b0afb80f984e5cbec2de80f7e1b",
         "path": "https://tsypuk.github.io/aws-news/news/windows_on_aws.json"
     }

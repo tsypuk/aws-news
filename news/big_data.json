@@ -1,5 +1,17 @@
 [
     {
+        "title": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+        "link": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/"
+    },
+    {
+        "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+        "link": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/"
+    },
+    {
+        "title": "When can an AI agent benefit from a Lakehouse?",
+        "link": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/"
+    },
+    {
         "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
         "link": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/"
     },
@@ -66,17 +78,5 @@
     {
         "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
         "link": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/"
-    },
-    {
-        "title": "Amazon\u2019s central data team lowers Redshift costs, improves SLAs with RG",
-        "link": "https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/"
-    },
-    {
-        "title": "How Klaviyo processes 3 billion daily events at scale with Amazon MSK Express",
-        "link": "https://aws.amazon.com/blogs/big-data/how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazon-msk-express/"
-    },
-    {
-        "title": "Announcing in-place upgrades from Standard brokers to Express brokers for Amazon MSK",
-        "link": "https://aws.amazon.com/blogs/big-data/announcing-in-place-upgrades-from-standard-brokers-to-express-brokers-for-amazon-msk/"
     }
 ]
