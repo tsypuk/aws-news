@@ -1,5 +1,9 @@
 [
     {
+        "title": "Building AI agents with NVIDIA on AWS",
+        "link": "https://aws.amazon.com/blogs/industries/building-ai-agents-with-nvidia-on-aws/"
+    },
+    {
         "title": "Scale GPU-accelerated Android virtual devices on AWS with remote GPU",
         "link": "https://aws.amazon.com/blogs/industries/scale-gpu-accelerated-android-virtual-devices-on-aws-with-remote-gpu/"
     },
@@ -34,9 +38,5 @@
     {
         "title": "Accelerating Financial Services workflows with AWS Quick for Industries",
         "link": "https://aws.amazon.com/blogs/industries/accelerating-financial-services-workflows-with-aws-quick-for-industries/"
-    },
-    {
-        "title": "How Invesco cut Kubernetes troubleshooting from 30 minutes to seconds with Amazon Bedrock AgentCore",
-        "link": "https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/"
     }
 ]
